@@ -1,0 +1,153 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 3rem;
+  background: #0e1431;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  .logo {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #e5e7eb;
+
+    span {
+      color: #22c55e;
+      margin-left: 0.25rem;
+    }
+  }
+
+  nav {
+    display: flex;
+    gap: 1.5rem;
+
+    a {
+      position: relative;
+      text-decoration: none;
+      font-size: 0.95rem;
+      color: #9ca3af;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: #e5e7eb;
+      }
+
+      &.active {
+        color: #e5e7eb;
+        font-weight: 500;
+      }
+
+      &.active::after,
+      &:hover::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 100%;
+        height: 2px;
+        background: #38bdf8;
+        border-radius: 999px;
+      }
+    }
+  }
+}
+.nird-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+
+  /* transparent / glassy at top */
+  background: linear-gradient(
+    to bottom,
+    rgba(15, 23, 42, 0.65),
+    rgba(15, 23, 42, 0.3),
+    transparent
+  );
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.navbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.75rem 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #e5e7eb;
+  letter-spacing: 0.03em;
+
+  span {
+    color: #22c55e;
+    margin-left: 0.25rem;
+  }
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+
+  a {
+    position: relative;
+    text-decoration: none;
+    font-size: 0.95rem;
+    color: #9ca3af;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: #e5e7eb;
+    }
+
+    &.active {
+      color: #e5e7eb;
+      font-weight: 500;
+    }
+
+    &.active::after,
+    &:hover::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, #38bdf8, #22c55e);
+      border-radius: 999px;
+    }
+  }
+}
+
+/* when scrolled: darker + light shadow */
+.nird-navbar.navbar-scrolled {
+  background: rgba(36, 52, 89, 0.94);
+  border-bottom-color: rgba(148, 163, 184, 0.6);
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.65);
+}
+
+@media (max-width: 768px) {
+  .navbar-inner {
+    padding-inline: 1rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    font-size: 0.85rem;
+  }
+}
+

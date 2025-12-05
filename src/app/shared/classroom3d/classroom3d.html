@@ -1,0 +1,9 @@
+<div class="classroom-wrapper">
+    <canvas #canvasClassroom class="classroom3d-canvas"></canvas>
+
+    <div class="controls-overlay">
+        <button class="btn-toggle" (click)="toggleMode()" [class.nird-mode]="isNirdMode">
+            {{ isNirdMode ? '🌱 Mode Durable (NIRD)' : '🏭 Mode Big Tech' }}
+        </button>
+    </div>
+</div>

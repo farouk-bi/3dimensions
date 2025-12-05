@@ -1,0 +1,45 @@
+.classroom-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.classroom3d-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 1.5rem;
+  background: radial-gradient(circle at top,
+      #1e293b,
+      #020617 60%,
+      #000 100%);
+}
+
+.controls-overlay {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.btn-toggle {
+  background: rgba(15, 23, 42, 0.8);
+  color: #fff;
+  border: 1px solid #475569;
+  padding: 0.5rem 1.2rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  font-weight: 500;
+  backdrop-filter: blur(4px);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: rgba(30, 41, 59, 0.9);
+  }
+
+  &.nird-mode {
+    border-color: #22c55e;
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.3);
+  }
+}

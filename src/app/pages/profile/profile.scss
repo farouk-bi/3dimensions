@@ -1,0 +1,102 @@
+.nird-section {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #020617 0, #000 100%);
+  color: #e5e7eb;
+}
+
+.nird-content {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 2.5rem;
+  max-width: 1000px;
+}
+
+.left h2 {
+  margin-bottom: 0.8rem;
+}
+
+.left p {
+  margin-bottom: 1rem;
+  color: #cbd5f5;
+}
+
+.left h3 {
+  margin-top: 0.9rem;
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+.left ul {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem;
+
+    input {
+      margin-right: 0.4rem;
+    }
+  }
+}
+
+.right {
+  border-radius: 1rem;
+  padding: 1.5rem;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  font-size: 0.9rem;
+
+  p {
+    color: #cbd5f5;
+    margin-bottom: 0.7rem;
+  }
+
+  ul {
+    padding-left: 1rem;
+    margin-bottom: 0.7rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .nird-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.status-card {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border-radius: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all 0.3s ease;
+
+  &.green {
+    background: rgba(34, 197, 94, 0.15);
+    border: 1px solid #22c55e;
+  }
+
+  &.yellow {
+    background: rgba(234, 179, 8, 0.15);
+    border: 1px solid #eab308;
+  }
+
+  &.red {
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid #ef4444;
+  }
+
+  .status-icon {
+    font-size: 2rem;
+  }
+
+  .status-text {
+    font-weight: 500;
+    line-height: 1.3;
+  }
+}

@@ -1,0 +1,91 @@
+<div class="py-5 nird-section">
+  <div class="container">
+    <div class="mb-4 text-center text-lg-start">
+      <h2 class="h3 text-light mb-2">Parcours NIRD : 3 axes pour agir</h2>
+      <p class="text-light-weak mb-0">
+        Voici une mini feuille de route en trois volets. Chaque carte propose
+        des actions simples à mettre en place dans un établissement.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Inclusion -->
+      <div class="col-md-4">
+        <div class="card h-100 bg-dark text-light border-secondary" [class.highlight]="needsInclusion">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 mb-2">
+              👥 Inclusion numérique
+              <span class="badge bg-danger ms-2" *ngIf="needsInclusion">Priorité</span>
+            </h3>
+            <p class="small text-light-weak">
+              S’assurer que personne n’est laissé de côté, même sans équipement
+              ou compétences numériques à la maison.
+            </p>
+            <ul class="small flex-grow-1">
+              <li>Mettre en place des créneaux d’accès libre encadrés.</li>
+              <li>Créer un “binôme numérique” : un élève aide un autre.</li>
+              <li>Adapter les outils pour les besoins spécifiques (handicap, FLE…).</li>
+            </ul>
+            <span class="badge rounded-pill bg-success-subtle text-success-emphasis mt-2">
+              Objectif : zéro élève exclu du numérique
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Responsabilité -->
+      <div class="col-md-4">
+        <div class="card h-100 bg-dark text-light border-secondary" [class.highlight]="needsResponsability">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 mb-2">
+              ⚖️ Responsabilité & éthique
+              <span class="badge bg-danger ms-2" *ngIf="needsResponsability">Priorité</span>
+            </h3>
+            <p class="small text-light-weak">
+              Comprendre ce qu’implique l’usage des services numériques et
+              limiter la dépendance aux grandes plateformes.
+            </p>
+            <ul class="small flex-grow-1">
+              <li>Organiser un atelier RGPD / données personnelles.</li>
+              <li>Tester une alternative libre à un service Big Tech.</li>
+              <li>Afficher une charte d’usage responsable du numérique.</li>
+            </ul>
+            <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis mt-2">
+              Objectif : des choix numériques éclairés
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Durabilité -->
+      <div class="col-md-4">
+        <div class="card h-100 bg-dark text-light border-secondary" [class.highlight]="needsSustainability">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 mb-2">
+              🌍 Durabilité & réemploi
+              <span class="badge bg-danger ms-2" *ngIf="needsSustainability">Priorité</span>
+            </h3>
+            <p class="small text-light-weak">
+              Réduire l’empreinte écologique du numérique en réparant, en
+              reconditionnant et en mutualisant.
+            </p>
+            <ul class="small flex-grow-1">
+              <li>Recenser le matériel dormant et le remettre en service.</li>
+              <li>Créer un “baromètre d’usage” des salles info.</li>
+              <li>Installer un OS léger sur de vieux postes plutôt que jeter.</li>
+            </ul>
+            <span class="badge rounded-pill bg-info-subtle text-info-emphasis mt-2">
+              Objectif : un numérique sobre et réparé
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-4 text-center text-light-weak small">
+      Cette application n’est pas un audit officiel, mais un support pour
+      imaginer un <strong>Village Numérique Résistant</strong> dans chaque
+      établissement.
+    </div>
+  </div>
+</div>

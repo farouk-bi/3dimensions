@@ -1,0 +1,101 @@
+<div class="home-page">
+
+  <!-- HERO -->
+  <section class="hero-section container-xl">
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-8">
+        <div class="chip-theme">
+          🐝 Numérique inclusif • Responsable • Durable
+        </div>
+
+        <h1 class="hero-title">NIRD Village</h1>
+
+        <p class="hero-subtitle">
+          Le campus numérique résistant aux <span>Big Tech</span>.
+        </p>
+
+        <p class="hero-text">
+          Imagine un établissement scolaire qui reprend le contrôle de son
+          numérique : moins de dépendance aux grandes plateformes, plus de
+          logiciels libres, de réemploi de matériel et d’inclusion pour tous
+          les élèves.
+        </p>
+
+        <p class="hero-text">
+          Cette application propose un <strong>parcours NIRD</strong> :
+          diagnostiquer ton établissement, découvrir des actions simples à mettre
+          en place et visualiser la transformation du campus en 3D.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg hero-btn-main" routerLink="/profile">
+            Diagnostiquer mon établissement
+          </a>
+          <a class="btn btn-outline-light btn-lg hero-btn-secondary" routerLink="/recommendation">
+            Explorer le parcours NIRD
+          </a>
+        </div>
+
+        <div class="hero-tags">
+          <span class="tag-pill">#LogicielsLibres</span>
+          <span class="tag-pill">#SobriétéNumérique</span>
+          <span class="tag-pill">#InclusionDigitale</span>
+          <span class="tag-pill">#RéemploiMatériel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1 : VILLAGE 3D A GAUCHE -->
+  <section class="viewer-section container-xl">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="viewer-card">
+          <app-viewer3d></app-viewer3d>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <h2 class="section-title">
+          Visualisation 3D du <span>Village Numérique Résistant</span>
+        </h2>
+        <p class="section-text">
+          L’anneau vert représente l’énergie NIRD autour du campus. La tour à
+          l’arrière symbolise les grandes plateformes centralisées, tandis que
+          les particules montrent les données qui reviennent progressivement
+          vers l’établissement.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 : CLASSE 3D PLUS BAS, SUR L’AUTRE CÔTÉ -->
+  <section class="viewer-section container-xl classroom-section">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6 order-lg-2">
+        <div class="viewer-card">
+          <app-classroom3d></app-classroom3d>
+        </div>
+      </div>
+      <div class="col-lg-6 order-lg-1">
+        <h2 class="section-title">
+          Une <span>salle de classe</span> au cœur de la transition
+        </h2>
+        <p class="section-text">
+          Cette scène 3D montre une salle de classe avec l’enseignant·e, des
+          rangées d’élèves et un tableau connecté. Elle illustre concrètement
+          comment les choix numériques impactent le quotidien des élèves :
+          logiciels utilisés, équipements réemployés, outils libres, etc.
+        </p>
+      </div>
+    </div>
+  </section>
+  <!-- MENTIONS LEGALES -->
+  <footer class="footer-section container-xl mt-5 mb-5 border-top pt-4">
+    <p class="text-muted small text-center">
+      © 2024 NIRD Village. Tous droits réservés.
+      <br>
+      Les éléments 3D présentés (Village NIRD et Salle de classe) sont générés procéduralement via Three.js et sont la
+      propriété exclusive de NIRD Village. Aucune réutilisation commerciale sans autorisation.
+    </p>
+  </footer>
+</div>

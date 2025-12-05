@@ -1,0 +1,58 @@
+<section class="nird-section">
+  <div class="nird-content">
+    <div class="left">
+      <h2>Diagnostic rapide de mon établissement</h2>
+      <p>
+        Coche les éléments qui ressemblent à la réalité de ton établissement.
+        Ce n’est pas un audit officiel, mais un point de départ pour imaginer
+        un <strong>Village Numérique Résistant</strong>.
+      </p>
+
+      <h3>👥 Inclusion numérique</h3>
+      <ul>
+        <li><input type="checkbox" [(ngModel)]="checkInclusion1" (ngModelChange)="save()" /> Postes ou créneaux pour les
+          élèves sans équipement.</li>
+        <li><input type="checkbox" [(ngModel)]="checkInclusion2" (ngModelChange)="save()" /> Formations de base au
+          numérique pour tous.</li>
+        <li><input type="checkbox" [(ngModel)]="checkInclusion3" (ngModelChange)="save()" /> Accès wifi et outils
+          répartis de façon équitable.</li>
+      </ul>
+
+      <h3>⚖️ Responsabilité & éthique</h3>
+      <ul>
+        <li><input type="checkbox" [(ngModel)]="checkResponsability1" (ngModelChange)="save()" /> Sensibilisation aux
+          données personnelles / RGPD.</li>
+        <li><input type="checkbox" [(ngModel)]="checkResponsability2" (ngModelChange)="save()" /> Tests d’alternatives
+          libres aux services Big Tech.</li>
+      </ul>
+
+      <h3>🌍 Durabilité & réemploi</h3>
+      <ul>
+        <li><input type="checkbox" [(ngModel)]="checkSustainability1" (ngModelChange)="save()" /> Utilisation ou projet
+          de PC reconditionnés.</li>
+        <li><input type="checkbox" [(ngModel)]="checkSustainability2" (ngModelChange)="save()" /> Réflexion sur la durée
+          de vie et la mutualisation.</li>
+      </ul>
+    </div>
+
+    <div class="right">
+      <h3>Profil NIRD (simplifié)</h3>
+      <p>
+        Score actuel : <strong>{{ score }} / 7</strong>
+      </p>
+
+      <div class="status-card" [ngClass]="diagnosticStatus">
+        <div class="status-icon" *ngIf="diagnosticStatus === 'green'">🟢</div>
+        <div class="status-icon" *ngIf="diagnosticStatus === 'yellow'">🟡</div>
+        <div class="status-icon" *ngIf="diagnosticStatus === 'red'">🔴</div>
+        <div class="status-text">
+          {{ statusText }}
+        </div>
+      </div>
+      <p>
+        La page <strong>“Parcours NIRD”</strong> donne des exemples d’actions
+        concrètes pour avancer.
+      </p>
+    </div>
+  </div>
+</section>

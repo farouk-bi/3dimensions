@@ -1,0 +1,7 @@
+<div class="viewer-wrapper">
+    <canvas #canvas3d class="viewer3d-canvas"></canvas>
+
+    <div *ngIf="tooltipVisible" class="viewer-tooltip" [ngStyle]="{'left.px': tooltipX, 'top.px': tooltipY}">
+        {{ tooltipText }}
+    </div>
+</div>
